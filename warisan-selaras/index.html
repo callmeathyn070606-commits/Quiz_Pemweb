@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warisan Selaras - Portofolio Kebudayaan Melayu Interaktif</title>
+    <meta name="description" content="Jelajahi keagungan budaya Melayu melalui portofolio interaktif pakaian tradisional, kuliner khas, seni musik, dan peta budaya yang elegan.">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Warisan Selaras - Portofolio Kebudayaan Melayu Interaktif">
+    <meta property="og:description" content="Jelajahi keagungan budaya Melayu melalui portofolio interaktif pakaian tradisional, kuliner khas, seni musik, dan peta budaya yang elegan.">
+    <meta property="og:image" content="assets/images/hero_bg.jpg">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION HEADER -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="#" class="logo" id="navLogo">
+                <span>WARISAN</span>SELARAS
+            </a>
+            
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#busana">Busana</a></li>
+                    <li><a href="#kuliner">Kuliner</a></li>
+                    <li><a href="#melodi">Melodi</a></li>
+                    <li><a href="#peta">Peta Budaya</a></li>
+                </ul>
+            </nav>
+            
+            <button class="hamburger" id="hamburger" aria-label="Menu navigasi">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="hero">
+        <div class="hero-content">
+            <p class="hero-subtitle">Eksplorasi Peradaban Agung</p>
+            <h1 class="hero-title">Keagungan Budaya <br><span class="text-gold">Melayu</span></h1>
+            <p class="hero-description">
+                Selamat datang di gerbang digital peradaban Melayu. Temukan keselarasan tradisi tenun yang anggun, cita rasa kuliner legendaris, serta melodi gema gambus yang memikat jiwa.
+            </p>
+            <a href="#busana" class="btn-royal">Jelajahi Warisan</a>
+        </div>
+    </section>
+
+    <!-- SECTION BUSANA (Pakaian Tradisional) -->
+    <section id="busana" class="section section-dark reveal">
+        <div class="container">
+            <h2 class="section-title">Busana Tradisional</h2>
+            
+            <div class="grid">
+                <!-- Baju Melayu & Kurung -->
+                <div class="card" data-category="busana" data-id="attire">
+                    <span class="card-badge">Pakaian Adat</span>
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/baju_melayu.jpg" alt="Sepasang Pakaian Adat Baju Melayu dan Baju Kurung" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Baju Melayu & Baju Kurung</h3>
+                        <p class="card-desc">Simbol kehormatan, keanggunan, dan kesopanan yang dipadukan dengan sarung kain songket legendaris.</p>
+                        <button class="btn-card" onclick="openDetails('attire')">Selami Makna</button>
+                    </div>
+                </div>
+
+                <!-- Kain Songket -->
+                <div class="card" data-category="busana" data-id="songket">
+                    <span class="card-badge">Tenunan</span>
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/songket_emas.jpg" alt="Detail kain songket emas Melayu" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Kain Songket Emas</h3>
+                        <p class="card-desc">Tenunan benang emas mewah warisan kerajaan, sarat dengan motif alam yang merefleksikan kedalaman adat.</p>
+                        <button class="btn-card" onclick="openDetails('songket')">Selami Makna</button>
+                    </div>
+                </div>
+
+                <!-- Tanjak & Destar -->
+                <div class="card" data-category="busana" data-id="tanjak">
+                    <span class="card-badge">Mahkota Kain</span>
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/tanjak.jpg" alt="Ilustrasi Tanjak Melayu" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Tanjak / Tengkolok</h3>
+                        <p class="card-desc">Lipatan kain kepala khas pria Melayu yang melambangkan status sosial, wibawa, dan keberanian budiman.</p>
+                        <button class="btn-card" onclick="openDetails('tanjak')">Selami Makna</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION KULINER (Makanan Tradisional) -->
+    <section id="kuliner" class="section section-maroon reveal">
+        <div class="container">
+            <h2 class="section-title">Cita Rasa Melayu</h2>
+            
+            <div class="grid">
+                <!-- Nasi Lemak -->
+                <div class="card" data-category="kuliner" data-id="nasilemak">
+                    <span class="card-badge">Kuliner Utama</span>
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/nasi_lemak.jpg" alt="Nasi Lemak khas Melayu" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Nasi Lemak Rendang</h3>
+                        <p class="card-desc">Nasi gurih harum kelapa yang dihidangkan bersama sambal tumis pedas-manis, rendang daging, dan ikan bilis.</p>
+                        <button class="btn-card" onclick="openDetails('nasilemak')">Lihat Resep</button>
+                    </div>
+                </div>
+
+                <!-- Roti Jala -->
+                <div class="card" data-category="kuliner" data-id="rotijala">
+                    <span class="card-badge">Kudapan</span>
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/roti_jala.jpg" alt="Roti Jala kuah kari" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Roti Jala Kuah Kari</h3>
+                        <p class="card-desc">Kudapan khas menyerupai jaring labu-labu, disajikan hangat dengan celupan kuah kari ayam kental yang gurih.</p>
+                        <button class="btn-card" onclick="openDetails('rotijala')">Lihat Resep</button>
+                    </div>
+                </div>
+
+                <!-- Bolu Kemojo -->
+                <div class="card" data-category="kuliner" data-id="kemojo">
+                    <span class="card-badge">Kue Tradisional</span>
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/bolu_kemojo.jpg" alt="Kue Bolu Kemojo khas Riau" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Bolu Kemojo Pandan</h3>
+                        <p class="card-desc">Bolu legendaris bermotif bunga kamboja dengan aroma khas pandan asli, bertekstur padat dan legit manis.</p>
+                        <button class="btn-card" onclick="openDetails('kemojo')">Lihat Resep</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION MELODI (Alat Musik & Seni) -->
+    <section id="melodi" class="section section-dark reveal">
+        <div class="container">
+            <h2 class="section-title">Gema Melodi</h2>
+            
+            <div class="grid">
+                <!-- Gambus -->
+                <div class="card" data-category="melodi" data-id="gambus">
+                    <span class="card-badge">Dawai Melayu</span>
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/gambus.jpg" alt="Alat musik Gambus" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Alat Musik Gambus</h3>
+                        <p class="card-desc">Instrumen petik berdawai khas Melayu yang mengalunkan irama syahdu padang pasir dan harmoni tradisi.</p>
+                        <div class="music-controls">
+                            <button class="btn-play" onclick="togglePlay('gambus', this)" aria-label="Putar sampel musik gambus">
+                                <svg viewBox="0 0 24 24" class="play-icon">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </button>
+                            <div class="waveform" id="wave-gambus">
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kompang -->
+                <div class="card" data-category="melodi" data-id="kompang">
+                    <span class="card-badge">Perkusi</span>
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/kompang.jpg" alt="Alat musik Kompang" class="card-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Kompang Perkusi</h3>
+                        <p class="card-desc">Rebana kecil kayu dengan kulit kambing penarik irama rancak pengiring arak-arakan pengantin dan tari Zapin.</p>
+                        <div class="music-controls">
+                            <button class="btn-play" onclick="togglePlay('kompang', this)" aria-label="Putar sampel musik kompang">
+                                <svg viewBox="0 0 24 24" class="play-icon">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </button>
+                            <div class="waveform" id="wave-kompang">
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                                <div class="wave-bar"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION PETA INTERAKTIF -->
+    <section id="peta" class="section section-maroon reveal">
+        <div class="container">
+            <h2 class="section-title">Peta Budaya Melayu</h2>
+            
+            <div class="map-layout">
+                <div class="map-container">
+                    <div class="map-placeholder" id="mapPlaceholder">
+                        <!-- Custom Stylized SVG Map -->
+                        <svg viewBox="0 0 600 350" class="map-svg" aria-hidden="true">
+                            <!-- Grid lines -->
+                            <g stroke="rgba(212, 175, 55, 0.05)" stroke-width="1" stroke-dasharray="4,4">
+                                <line x1="100" y1="0" x2="100" y2="350" />
+                                <line x1="200" y1="0" x2="200" y2="350" />
+                                <line x1="300" y1="0" x2="300" y2="350" />
+                                <line x1="400" y1="0" x2="400" y2="350" />
+                                <line x1="500" y1="0" x2="500" y2="350" />
+                                <line x1="0" y1="100" x2="600" y2="100" />
+                                <line x1="0" y1="200" x2="600" y2="200" />
+                                <line x1="0" y1="300" x2="600" y2="300" />
+                            </g>
+                            
+                            <!-- Pins are rendered as separate HTML elements overlaying the SVG -->
+                            
+                            <!-- Compass Rose -->
+                            <g transform="translate(70, 280) scale(0.6)" stroke="rgba(212, 175, 55, 0.4)" stroke-width="1.5" fill="none">
+                                <circle cx="0" cy="0" r="30" stroke-dasharray="2,2"/>
+                                <circle cx="0" cy="0" r="5" fill="var(--royal-gold)"/>
+                                <line x1="-40" y1="0" x2="40" y2="0" />
+                                <line x1="0" y1="-40" x2="0" y2="40" />
+                                <polygon points="0,-35 4,-8 0,0 -4,-8" fill="rgba(212, 175, 55, 0.2)" />
+                                <polygon points="0,35 4,8 0,0 -4,8" fill="rgba(212, 175, 55, 0.2)" />
+                                <polygon points="-35,0 -8,4 0,0 -8,-4" fill="rgba(212, 175, 55, 0.2)" />
+                                <polygon points="35,0 8,4 0,0 8,-4" fill="rgba(212, 175, 55, 0.2)" />
+                            </g>
+                        </svg>
+
+                        <div class="map-graphic">
+                            <span>KARTOGRAFI KEPULAUAN</span>
+                            <small>Ketuk wilayah atau titik emas</small>
+                        </div>
+                        <div class="map-pin" data-region="malaya" title="Semenanjung Malaya"></div>
+                        <div class="map-pin" data-region="deli" title="Tanah Deli / Sumatra Utara"></div>
+                        <div class="map-pin" data-region="riau" title="Riau Daratan"></div>
+                        <div class="map-pin" data-region="kepri" title="Kepulauan Riau"></div>
+                        <div class="map-pin" data-region="kalbar" title="Kalimantan Barat"></div>
+                    </div>
+                </div>
+                
+                <div class="map-details">
+                    <h3 id="regionTitle">Tanah Deli (Sumatra Utara)</h3>
+                    <p id="regionDesc">Kawasan pesisir timur Sumatra yang terkenal dengan kemegahan Istana Maimun, dipengaruhi perpaduan budaya Melayu, Islam, dan Kesultanan Deli yang anggun.</p>
+                    <ul id="regionHighlights">
+                        <li>Istana Maimun & Masjid Raya Al-Mashun</li>
+                        <li>Seni Musik Ronggeng Melayu Deli</li>
+                        <li>Baju Melayu model Deli dengan Samping songket khas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo">
+                    <span>WARISAN</span>SELARAS
+                </a>
+                <p style="margin-top: 1.2rem;">Portal portofolio kebudayaan Melayu yang dilestarikan secara digital demi generasi masa depan bangsa.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Navigasi</h3>
+                <ul>
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#busana">Busana Tradisional</a></li>
+                    <li><a href="#kuliner">Cita Rasa Kuliner</a></li>
+                    <li><a href="#melodi">Gema Melodi Musik</a></li>
+                    <li><a href="#peta">Peta Wilayah Budaya</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Hubungi Kami</h3>
+                <p>Surel: info@warisanselaras.org<br>Telepon: +62 812-7683-4199<br>Lokasi: Pekanbaru, Riau, Indonesia</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="YouTube">YT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Warisan Selaras. Semua Hak Dilindungi. Dibuat dengan cinta untuk Kebudayaan Melayu.</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE MODAL DETAIL -->
+    <div class="modal" id="detailsModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body">
+                <p class="modal-subtitle" id="modalCategory">Kategori Budaya</p>
+                <h2 id="modalTitle">Judul Item</h2>
+                
+                <div class="modal-info-grid">
+                    <p id="modalDesc1">Deskripsi utama filosofi atau bahan-bahan pembuatan.</p>
+                    <p id="modalDesc2">Deskripsi tambahan mengenai sejarah dan kegunaan adat.</p>
+                </div>
+                
+                <div class="modal-meta" id="modalMetaSection">
+                    <h4 class="modal-meta-title" id="modalMetaTitle">Nilai Filosofis</h4>
+                    <p id="modalMetaContent">Makna mendalam yang terkandung di dalamnya.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
